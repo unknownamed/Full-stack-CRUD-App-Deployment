@@ -12,6 +12,8 @@ React 화면에서 Express API를 호출하고, MongoDB에 할 일을 저장합�
 
 <a href="docs/images/todo-desktop-demo.gif"><img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제를 보여주는 데스크톱 데모"></a>
 
+[시연 영상 재생](docs/demo/playback.mp4)
+
 > 로컬에서 저장소의 프론트엔드·백엔드와 임시 MongoDB를 실행해 캡처했습니다. 할 일 추가 → 완료 처리 → 삭제 흐름이며, 배포 앱과 같은 소스입니다.
 
 ## 주요 기능
