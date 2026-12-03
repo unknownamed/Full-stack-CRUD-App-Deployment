@@ -6,8 +6,6 @@ React 화면에서 Express API를 호출하고, MongoDB에 할 일을 저장합�
 
 [배포 앱 열기](https://full-stack-crud-app-deployment.vercel.app/) · [초기 요구사항](LEARNING-NOTES.md) · [구조와 구현 정리](result.md)
 
-`React 18` · `Vite 5` · `Tailwind CSS 3` · `Express 4` · `MongoDB / Mongoose`
-
 ## 동작 미리보기
 
 <img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제를 보여주는 데스크톱 데모">
@@ -15,6 +13,8 @@ React 화면에서 Express API를 호출하고, MongoDB에 할 일을 저장합�
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@8081b818ddddcb7ab25f1dde6f8a58135cddf226/docs/demo/playback.mp4)
 
 > 로컬에서 저장소의 프론트엔드·백엔드와 임시 MongoDB를 실행해 캡처했습니다. 할 일 추가 → 완료 처리 → 삭제 흐름이며, 배포 앱과 같은 소스입니다.
+
+`React 18` · `Vite 5` · `Tailwind CSS 3` · `Express 4` · `MongoDB / Mongoose`
 
 ## 주요 기능
 
