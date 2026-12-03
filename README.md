@@ -10,7 +10,7 @@ React 화면에서 Express API를 호출하고, MongoDB에 할 일을 저장합�
 
 ## 동작 미리보기
 
-<a href="https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@8081b818ddddcb7ab25f1dde6f8a58135cddf226/docs/demo/playback.mp4"><img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제를 보여주는 데스크톱 데모"></a>
+<img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제를 보여주는 데스크톱 데모">
 
 [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@8081b818ddddcb7ab25f1dde6f8a58135cddf226/docs/demo/playback.mp4)
 
