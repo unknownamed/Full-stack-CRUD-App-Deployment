@@ -6,7 +6,7 @@
 
 [배포 앱 열기](https://full-stack-crud-app-deployment.vercel.app/) · [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@8081b818ddddcb7ab25f1dde6f8a58135cddf226/docs/demo/playback.mp4)
 
-<img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제를 보여주는 데스크톱 시연">
+<img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제 후 새로고침해도 저장 상태가 유지되는 데스크톱 시연">
 
 `React 18` · `Vite 5` · `Tailwind CSS 3` · `Express 4` · `MongoDB / Mongoose` · `Vercel`
 
