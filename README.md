@@ -4,7 +4,7 @@
 
 <img src="docs/readme/todo-list.png" width="720" alt="Focus Todos 화면: 할 일 세 건 중 한 건이 완료 처리되어 새로고침 뒤에도 유지된 모습">
 
-[배포 앱 열기](https://full-stack-crud-app-deployment.vercel.app/) · [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@8081b818ddddcb7ab25f1dde6f8a58135cddf226/docs/demo/playback.mp4)
+[배포 앱 열기](https://full-stack-crud-app-deployment.vercel.app/) · [시연 영상 재생](https://cdn.jsdelivr.net/gh/unknownamed/Full-stack-CRUD-App-Deployment@913abb9aaf3e5243b3e559898bdbcfa997d65f45/docs/demo/playback.mp4)
 
 <img src="docs/images/todo-desktop-demo.gif" width="720" alt="할 일 추가, 완료 처리, 삭제 후 새로고침해도 저장 상태가 유지되는 데스크톱 시연">
 
